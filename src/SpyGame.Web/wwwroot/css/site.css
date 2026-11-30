@@ -455,3 +455,15 @@ input.code-input { font-family: "JetBrains Mono", monospace; font-size: 1.35rem;
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+a.footer-author {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a.footer-author:hover {
+  color: inherit;
+  text-decoration-thickness: 2px;
+}
